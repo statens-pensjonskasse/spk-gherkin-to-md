@@ -29,7 +29,7 @@
 
         <picocli.version>4.7.7</picocli.version>
         <jgitflow-plugin.version>1.0-m5.1</jgitflow-plugin.version>
-        <git-commit-id-maven-plugin.version>10.0.1</git-commit-id-maven-plugin.version>
+        <git-commit-id-maven-plugin.version>10.0.2</git-commit-id-maven-plugin.version>
 
         <junit.version>6.1.3</junit.version>
         <assertj.version>3.27.7</assertj.version>
